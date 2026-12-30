@@ -10,6 +10,8 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 [**Browse the interactive portfolio**](https://chenhuiyu.github.io/deep-ml/) to replay this filling in over time.
 
+[Practice guide](PRACTICE.md) · [Problems](#problems) · [Math](#math) · [Intuition](#intuition)
+
 ## Problems
 
 | | Difficulty | Solved | |
