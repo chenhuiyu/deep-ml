@@ -1,5 +1,7 @@
 # Deep-ML
 
+[![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/deep-ml)](https://github.com/chenhuiyu/deep-ml/commits) [![Stars](https://img.shields.io/github/stars/chenhuiyu/deep-ml?style=flat)](https://github.com/chenhuiyu/deep-ml/stargazers)
+
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
 **9** solved · 5 problems · 0 labs · 2 math · 2 intuition
