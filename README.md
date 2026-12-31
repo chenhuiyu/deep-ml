@@ -1,16 +1,12 @@
 # Deep-ML
 
-[![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/deep-ml)](https://github.com/chenhuiyu/deep-ml/commits) [![Stars](https://img.shields.io/github/stars/chenhuiyu/deep-ml?style=flat)](https://github.com/chenhuiyu/deep-ml/stargazers)
-
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**9** solved · 5 problems · 0 labs · 2 math · 2 intuition
+**10** solved · 6 problems · 0 labs · 2 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://chenhuiyu.github.io/deep-ml/) to replay this filling in over time.
-
-[Practice guide](PRACTICE.md) · [Problems](#problems) · [Math](#math) · [Intuition](#intuition)
 
 ## Problems
 
@@ -20,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-12-22 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-22 | [solution](problems/0083-dot-product-calculator) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-22 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Regex-Based Text Tokenizer](https://www.deep-ml.com/problems/940) | easy | 2026-12-31 | [solution](problems/0940-regex-based-text-tokenizer) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-22 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 
 ## Math
