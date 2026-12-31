@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 6 problems · 0 labs · 2 math · 2 intuition
+**11** solved · 7 problems · 0 labs · 2 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-22 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Regex-Based Text Tokenizer](https://www.deep-ml.com/problems/940) | easy | 2026-12-31 | [solution](problems/0940-regex-based-text-tokenizer) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-22 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
+| [Simple Word Tokenizer Encode and Decode](https://www.deep-ml.com/problems/942) | easy | 2026-12-31 | [solution](problems/0942-simple-word-tokenizer-encode-and-decode) |
 
 ## Math
 
